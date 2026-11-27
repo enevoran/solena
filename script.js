@@ -62,10 +62,10 @@ const PARQUES = [
     fotos: ["sta-cecilia-1.png"]
   },
   {
-    cliente: "Aserradero del Centro", ubicacion: "Oberá",
-    kwp: "125 kWp", tipo: "On Grid", estado: "proximo",
-    desc: "Equipos comprados, próximos a instalar.",
-    fotos: []
+    cliente: "Aserradero Pinares del Centro", ubicacion: "Oberá",
+    kwp: "125 kWp", tipo: "On Grid", estado: "curso",
+    desc: "Instalación en curso sobre el techo del aserradero.",
+    fotos: ["pinares-del-centro.png"]
   },
   {
     cliente: "Imprenta Universal", ubicacion: "Leandro N. Alem",
@@ -76,6 +76,7 @@ const PARQUES = [
 ];
 
 const ESTADOS = {
+  curso:     { txt: "En obra",       cls: "badge-curso" },
   operativo: { txt: "Operativo",     cls: "badge-op" },
   diseno:    { txt: "En diseño",     cls: "badge-design" },
   proximo:   { txt: "Próximamente",  cls: "badge-soon" }

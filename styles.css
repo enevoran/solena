@@ -222,6 +222,7 @@ h1,h2,h3,h4{font-family:var(--f-disp);letter-spacing:-.02em;line-height:1.08;tex
 .badge-op{background:#DCF3E6;color:var(--live-dark)}
 .badge-design{background:#FBEFC0;color:var(--yellow-dark)}
 .badge-soon{background:#E7EDE1;color:var(--green-txt)}
+.badge-curso{background:#FBEFC0;color:var(--yellow-dark)}
 
 /* portada de foto real + contador de galería */
 .case .photo img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
