@@ -63,8 +63,8 @@ const PARQUES = [
   },
   {
     cliente: "Aserradero Pinares del Centro", ubicacion: "Oberá",
-    kwp: "125 kWp", tipo: "On Grid", estado: "curso",
-    desc: "Instalación en curso sobre el techo del aserradero.",
+    kwp: "125 kWp", tipo: "On Grid", estado: "operativo",
+    desc: "Parque solar sobre el techo del aserradero.",
     fotos: ["pinares-del-centro.png"]
   },
   {
